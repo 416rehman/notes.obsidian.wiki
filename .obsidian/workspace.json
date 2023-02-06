@@ -13,14 +13,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Hello.md",
+                "file": "Notes/Rotation in OpenGL.md",
+                "mode": "source",
+                "backlinks": false,
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "ad844f49b982db8c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/WTF.md",
                 "mode": "source",
                 "backlinks": false,
                 "source": false
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -94,7 +108,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Notes/Hello.md",
+                "file": "Notes/WTF.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -111,7 +125,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Notes/Hello.md",
+                "file": "Notes/WTF.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -134,7 +148,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/Hello.md"
+                "file": "Notes/WTF.md"
               }
             }
           }
@@ -159,11 +173,11 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "ddaa118cc17ad7e0",
+  "active": "ad844f49b982db8c",
   "lastOpenFiles": [
+    "Notes/Rotation in OpenGL.md",
     "Home.md",
     "README.md",
-    "Notes/Hello.md",
     "Drawings/hi.excalidraw.md",
     "Notes/Untitled Kanban.md",
     "Boards/Untitled Kanban.md",
