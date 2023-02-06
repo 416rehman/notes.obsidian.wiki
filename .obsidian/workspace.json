@@ -4,16 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "0013212bc6a1433f",
+        "id": "2e791c9f40e821c5",
         "type": "tabs",
         "children": [
           {
-            "id": "c132d0cd68581e82",
+            "id": "0d34e115b4d06197",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "_obsidian/_templates/_excalidraw.template.md"
+                "file": "_obsidian/_templates/_task.template.md",
+                "mode": "source",
+                "backlinks": false,
+                "source": false
               }
             }
           }
@@ -64,14 +67,15 @@
             }
           },
           {
-            "id": "d6f40f0773c1486b",
+            "id": "0de5b36cabfe68d3",
             "type": "leaf",
             "state": {
               "type": "tagfolder-view",
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -91,7 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_obsidian/_templates/_excalidraw.template.md",
+                "file": "_obsidian/_templates/_task.template.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -108,7 +112,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_obsidian/_templates/_excalidraw.template.md",
+                "file": "_obsidian/_templates/_task.template.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -131,7 +135,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_obsidian/_templates/_excalidraw.template.md"
+                "file": "_obsidian/_templates/_task.template.md"
               }
             }
           }
@@ -156,10 +160,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "5fcdbb56e3414699",
+  "active": "0de5b36cabfe68d3",
   "lastOpenFiles": [
-    "_obsidian/_templates/_task.template.md",
     "_obsidian/_templates/_excalidraw.template.md",
+    "_obsidian/_templates/_task.template.md",
     "Boards/_kanban_tasks/Hello.md",
     "Boards/_Kanboard.md",
     "Drawings/hi.excalidraw.md",
