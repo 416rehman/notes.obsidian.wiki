@@ -19,22 +19,8 @@
                 "source": false
               }
             }
-          },
-          {
-            "id": "ad844f49b982db8c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes/WTF.md",
-                "mode": "source",
-                "backlinks": false,
-                "source": false
-              }
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -108,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Notes/WTF.md",
+                "file": "Notes/Rotation in OpenGL.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -125,7 +111,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Notes/WTF.md",
+                "file": "Notes/Rotation in OpenGL.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -148,7 +134,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/WTF.md"
+                "file": "Notes/Rotation in OpenGL.md"
               }
             }
           }
@@ -173,8 +159,9 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "ad844f49b982db8c",
+  "active": "ddaa118cc17ad7e0",
   "lastOpenFiles": [
+    "Notes/WTF.md",
     "Notes/Rotation in OpenGL.md",
     "Home.md",
     "README.md",
@@ -183,7 +170,6 @@
     "Boards/Untitled Kanban.md",
     "Drawings/hi.excalidraw.svg",
     "_obsidian/_attachments/Pasted Image 20230205220603_747.png",
-    "_obsidian/_attachments/Pasted Image 20230205220536_790.png",
-    "Notes/canvas.canvas"
+    "_obsidian/_attachments/Pasted Image 20230205220536_790.png"
   ]
 }
