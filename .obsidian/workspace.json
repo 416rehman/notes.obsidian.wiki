@@ -67,7 +67,7 @@
             }
           },
           {
-            "id": "0de5b36cabfe68d3",
+            "id": "b6841de85e25ed7a",
             "type": "leaf",
             "state": {
               "type": "tagfolder-view",
@@ -160,7 +160,7 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "0de5b36cabfe68d3",
+  "active": "b6841de85e25ed7a",
   "lastOpenFiles": [
     "_obsidian/_templates/_excalidraw.template.md",
     "_obsidian/_templates/_task.template.md",
