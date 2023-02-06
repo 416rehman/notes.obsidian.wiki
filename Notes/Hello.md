@@ -1,1 +1,3 @@
-This is a sample note!
+#GAM531
+
+This is a test file :)

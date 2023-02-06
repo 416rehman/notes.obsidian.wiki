@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Notes/Hello.md",
                 "mode": "source",
                 "backlinks": false,
                 "source": false
@@ -74,8 +74,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -95,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "Notes/Hello.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -112,7 +111,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
+                "file": "Notes/Hello.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -135,7 +134,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md"
+                "file": "Notes/Hello.md"
               }
             }
           }
@@ -160,17 +159,17 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "d6f40f0773c1486b",
+  "active": "ddaa118cc17ad7e0",
   "lastOpenFiles": [
+    "Home.md",
+    "README.md",
     "Notes/Hello.md",
     "Drawings/hi.excalidraw.md",
     "Notes/Untitled Kanban.md",
     "Boards/Untitled Kanban.md",
-    "Home.md",
     "Drawings/hi.excalidraw.svg",
     "_obsidian/_attachments/Pasted Image 20230205220603_747.png",
     "_obsidian/_attachments/Pasted Image 20230205220536_790.png",
-    "Notes/canvas.canvas",
-    "Notes/canvas.md"
+    "Notes/canvas.canvas"
   ]
 }
